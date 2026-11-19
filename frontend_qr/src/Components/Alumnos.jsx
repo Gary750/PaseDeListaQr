@@ -732,7 +732,7 @@ const confirmarImportacionMasiva = async () => {
                             <div className="p-3 bg-white border border-gray-200 rounded-xl shadow-inner inline-block">
                                 <img
                                     src={`https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(
-                                        `Matrícula: ${alumnoSeleccionadoQR.matricula} \vert{} Nombre:${alumnoSeleccionadoQR.nombre} ${alumnoSeleccionadoQR.apellidoPaterno}${alumnoSeleccionadoQR.apellidoMaterno || ""}`
+                                        String(alumnoSeleccionadoQR.matricula)
                                     )}`}
                                     alt={`QR de ${alumnoSeleccionadoQR.nombre}`}
                                     className="w-44 h-44 object-contain"
@@ -740,7 +740,7 @@ const confirmarImportacionMasiva = async () => {
                             </div>
 
                             <p className="text-[11px] text-gray-400 mt-4">
-                                Al escanear este código se obtendrá la matrícula y los datos completos del alumno.
+                                Al escanear este código se obtendrá únicamente la matrícula del alumno.
                             </p>
                         </div>
 
